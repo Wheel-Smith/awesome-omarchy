@@ -437,6 +437,15 @@ omarchy-theme-install https://github.com/tahayvr/omarchy-gold-rush-theme
 ```
 ---
 
+### [Graphite Glass](https://github.com/Kashif-Kamran/omarchy-graphite-glass-theme)
+
+[![Graphite Glass Preview](https://github.com/Kashif-Kamran/omarchy-graphite-glass-theme/raw/main/preview.png)](https://github.com/Kashif-Kamran/omarchy-graphite-glass-theme)
+Install:
+```
+omarchy-theme-install https://github.com/Kashif-Kamran/omarchy-graphite-glass-theme
+```
+---
+
 ### [Green Garden](https://github.com/kalk-ak/omarchy-green-garden-theme)
 
 [![Green Garden Preview](https://raw.githubusercontent.com/kalk-ak/Stash/master/Omarchy-Green-Garden-Images/omarchy-lush-green.png)](https://github.com/kalk-ak/omarchy-green-garden-theme)
