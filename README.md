@@ -768,6 +768,15 @@ omarchy-theme-install https://github.com/vyrx-dev/omarchy-void-theme
 ```
 ---
 
+### [Vortex](https://github.com/lucasthalesmaxi-hub/omarchy-vortex-theme)
+
+[![Vortex Preview](https://raw.githubusercontent.com/lucasthalesmaxi-hub/omarchy-vortex-theme/main/preview.png)](https://github.com/lucasthalesmaxi-hub/omarchy-vortex-theme)
+Install:
+```
+omarchy theme install https://github.com/lucasthalesmaxi-hub/omarchy-vortex-theme
+```
+---
+
 ### [Wasteland](https://github.com/perfektnacht/omarchy-wasteland-theme)
 
 [![Wasteland Preview](https://raw.githubusercontent.com/perfektnacht/omarchy-wasteland-theme/main/assets/Desktop.png)](https://github.com/perfektnacht/omarchy-wasteland-theme)
