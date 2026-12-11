@@ -347,6 +347,15 @@ omarchy-theme-install https://github.com/Hydradevx/omarchy-ember-n-ash-theme
 ```
 ---
 
+### [Estoicismo Axiomático](https://github.com/lucasthalesmaxi-hub/omarchy-estoicismo-axiomatico-theme)
+
+[![Estoicismo Axiomático Preview](https://github.com/lucasthalesmaxi-hub/omarchy-estoicismo-axiomatico-theme/raw/main/preview.png)](https://github.com/lucasthalesmaxi-hub/omarchy-estoicismo-axiomatico-theme)
+Install:
+```
+omarchy-theme-install https://github.com/lucasthalesmaxi-hub/omarchy-estoicismo-axiomatico-theme
+```
+---
+
 ### [Felix](https://github.com/TyRichards/omarchy-felix-theme)
 
 [![Felix Preview](https://github.com/TyRichards/omarchy-felix-theme/raw/main/theme.png)](https://github.com/TyRichards/omarchy-felix-theme)
@@ -552,6 +561,15 @@ Install:
 ```
 omarchy-theme-install https://github.com/somerocketeer/omarchy-nagai-twilight-theme
 ```
+
+### [Neo Tokyo](https://github.com/lucasthalesmaxi-hub/omarchy-neo-tokyo-theme)
+
+[![Neo Tokyo Preview](https://github.com/lucasthalesmaxi-hub/omarchy-neo-tokyo-theme/raw/main/preview.png)](https://github.com/lucasthalesmaxi-hub/omarchy-neo-tokyo-theme)
+Install:
+```
+omarchy-theme-install https://github.com/lucasthalesmaxi-hub/omarchy-neo-tokyo-theme
+```
+---
 
 ### [NES](https://github.com/bjarneo/omarchy-nes-theme)
 
@@ -765,6 +783,15 @@ omarchy-theme-install https://github.com/lavarinimoreira/omarchy-vice-city-theme
 Install:
 ```
 omarchy-theme-install https://github.com/vyrx-dev/omarchy-void-theme
+```
+---
+
+### [Vortex](https://github.com/lucasthalesmaxi-hub/omarchy-vortex-theme)
+
+[![Vortex Preview](https://github.com/lucasthalesmaxi-hub/omarchy-vortex-theme/raw/main/preview.png)](https://github.com/lucasthalesmaxi-hub/omarchy-vortex-theme)
+Install:
+```
+omarchy-theme-install https://github.com/lucasthalesmaxi-hub/omarchy-vortex-theme
 ```
 ---
 
